@@ -1,0 +1,511 @@
+{
+ "books": [
+  {
+   "title": "الأجنحة المتكسرة",
+   "author": "جبران خليل جبران",
+   "year": "1912",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "قصة حب حزينة في بيروت مطلع القرن العشرين بين شاب وسلمى كرامة، يحاصرها العرف والسلطة.",
+   "cover": "00.jpg",
+   "fit": "slice",
+   "bg": "#d1bf84",
+   "position": 0
+  },
+  {
+   "title": "L'Étranger",
+   "author": "Albert Camus",
+   "year": "1942",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "ميرسو، موظف جزائري هادئ، يرتكب جريمة قتل تحت شمس حارقة، وتصبح محاكمته مواجهة مع اللامبالاة والمعنى.",
+   "cover": "01.jpg",
+   "fit": "slice",
+   "bg": "#f9ead4",
+   "position": 1
+  },
+  {
+   "title": "Things Fall Apart",
+   "author": "Chinua Achebe",
+   "year": "1958",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "حكاية أوكونكوو، المحارب الإيغبو القوي، وانهيار عالمه مع وصول المبشّرين والإدارة الاستعمارية إلى نيجيريا.",
+   "cover": "02.jpg",
+   "fit": "slice",
+   "bg": "#737b60",
+   "position": 2
+  },
+  {
+   "title": "مدن الملح",
+   "author": "عبد الرحمن منيف",
+   "year": "1984",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "ملحمة روائية عن الصحراء العربية حين يصلها النفط، وتبدأ حياة أهلها بالتحوّل إلى الأبد.",
+   "cover": "03.jpg",
+   "fit": "slice",
+   "bg": "#dbdee3",
+   "position": 3
+  },
+  {
+   "title": "Le Petit Prince",
+   "author": "Antoine de Saint-Exupéry",
+   "year": "1943",
+   "genre": "حكاية",
+   "lang": "fr",
+   "synopsis": "طيّار تعطّل في الصحراء يلتقي أميرًا صغيرًا قادمًا من كوكب بعيد، فيتعلّم منه معنى الصداقة والمسؤولية.",
+   "cover": "04.jpg",
+   "fit": "slice",
+   "bg": "#517b9f",
+   "position": 4
+  },
+  {
+   "title": "One Hundred Years of Solitude",
+   "author": "Gabriel García Márquez",
+   "year": "1967",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "سيرة عائلة بوينديا عبر سبعة أجيال في بلدة ماكوندو، حيث يمتزج الواقع بالسحر.",
+   "cover": "05.jpg",
+   "fit": "slice",
+   "bg": "#6a9a4e",
+   "position": 5
+  },
+  {
+   "title": "موسم الهجرة إلى الشمال",
+   "author": "الطيب صالح",
+   "year": "1966",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "عائد من دراسته في إنجلترا إلى قرية على النيل يلتقي مصطفى سعيد، الرجل الذي يحمل سرًّا ثقيلًا من لندن.",
+   "cover": "06.jpg",
+   "fit": "slice",
+   "bg": "#ebe2e4",
+   "position": 6
+  },
+  {
+   "title": "Les Misérables",
+   "author": "Victor Hugo",
+   "year": "1862",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "رحلة جان فالجان، السجين السابق الباحث عن الخلاص في فرنسا القرن التاسع عشر وهو يطارده المفتّش جافير.",
+   "cover": "07.jpg",
+   "fit": "slice",
+   "bg": "#3f493a",
+   "position": 7
+  },
+  {
+   "title": "1984",
+   "author": "George Orwell",
+   "year": "1949",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "في دولة تراقب كل شيء، يحاول ونستون سميث أن يحتفظ بحقيقته وحبّه في وجه الأخ الأكبر.",
+   "cover": "08.jpg",
+   "fit": "slice",
+   "bg": "#683428",
+   "position": 8
+  },
+  {
+   "title": "عزازيل",
+   "author": "يوسف زيدان",
+   "year": "2008",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "مخطوطات الراهب هيبا في القرن الخامس الميلادي بين الإسكندرية وسوريا، يدوّن فيها صراعه بين الإيمان والشك.",
+   "cover": "09.jpg",
+   "fit": "slice",
+   "bg": "#efe8e2",
+   "position": 9
+  },
+  {
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "year": "1813",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "إليزابيث بينيت والسيد دارسي، حكاية حب وكبرياء وأحكام مسبقة في الريف الإنجليزي.",
+   "cover": "10.jpg",
+   "fit": "slice",
+   "bg": "#3f2b1a",
+   "position": 10
+  },
+  {
+   "title": "Bonjour Tristesse",
+   "author": "Françoise Sagan",
+   "year": "1954",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "صيف على الريفييرا الفرنسية، تدبّر فيه سيسيل ابنة السابعة عشرة خطة تقلب حياة والدها وتترك أثرًا لا يُنسى.",
+   "cover": "11.jpg",
+   "fit": "slice",
+   "bg": "#9d7873",
+   "position": 11
+  },
+  {
+   "title": "ثلاثية غرناطة",
+   "author": "رضوى عاشور",
+   "year": "1994",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "حكاية عائلة أندلسية في غرناطة بعد سقوطها، تتتبّع ثلاثة أجيال في مواجهة التهجير ومحاكم التفتيش.",
+   "cover": "12.jpg",
+   "fit": "slice",
+   "bg": "#241c17",
+   "position": 12
+  },
+  {
+   "title": "الخبز الحافي",
+   "author": "محمد شكري",
+   "year": "1982",
+   "genre": "سيرة ذاتية",
+   "lang": "ar",
+   "synopsis": "سيرة قاسية لطفولة فقيرة في شمال المغرب، يرويها محمد شكري بصدق عارٍ.",
+   "cover": "13.jpg",
+   "fit": "slice",
+   "bg": "#6f5f5b",
+   "position": 13
+  },
+  {
+   "title": "اللص والكلاب",
+   "author": "نجيب محفوظ",
+   "year": "1961",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "سعيد مهران يخرج من السجن باحثًا عن الانتقام ممّن خانوه، فتطارده الشرطة في شوارع القاهرة.",
+   "cover": "14.jpg",
+   "fit": "slice",
+   "bg": "#6a8171",
+   "position": 14
+  },
+  {
+   "title": "رجال في الشمس",
+   "author": "غسان كنفاني",
+   "year": "1963",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "ثلاثة فلسطينيين يحاولون الوصول إلى الكويت مختبئين داخل صهريج ماء في عزّ الصيف.",
+   "cover": "15.jpg",
+   "fit": "slice",
+   "bg": "#e9e0d9",
+   "position": 15
+  },
+  {
+   "title": "ساق البامبو",
+   "author": "سعود السنعوسي",
+   "year": "2012",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "شاب كويتي من أمّ فلبينية يبحث عن هويته ووطن أبيه بين بلدين.",
+   "cover": "16.jpg",
+   "fit": "slice",
+   "bg": "#8a996a",
+   "position": 16
+  },
+  {
+   "title": "زقاق المدق",
+   "author": "نجيب محفوظ",
+   "year": "1947",
+   "genre": "رواية",
+   "lang": "ar",
+   "synopsis": "حياة سكان زقاق قديم في القاهرة خلال الحرب العالمية الثانية، وأحلام شبابه وخيباتهم.",
+   "cover": "17.jpg",
+   "fit": "slice",
+   "bg": "#aa9485",
+   "position": 17
+  },
+  {
+   "title": "الأيام",
+   "author": "طه حسين",
+   "year": "1929",
+   "genre": "سيرة ذاتية",
+   "lang": "ar",
+   "synopsis": "سيرة طفل فقد بصره، ورحلته من قرية في الصعيد إلى الأزهر ثم إلى باريس.",
+   "cover": "18.jpg",
+   "fit": "slice",
+   "bg": "#cbbdab",
+   "position": 18
+  },
+  {
+   "title": "كليلة ودمنة",
+   "author": "ابن المقفع",
+   "year": "نحو 750",
+   "genre": "حكايات",
+   "lang": "ar",
+   "synopsis": "حكايات على لسان الحيوان تحمل الحكمة والنصيحة للملوك، من أشهر كتب الأدب العربي.",
+   "cover": "19.jpg",
+   "fit": "meet",
+   "bg": "#c55b58",
+   "position": 19
+  },
+  {
+   "title": "To Kill a Mockingbird",
+   "author": "Harper Lee",
+   "year": "1960",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "في بلدة أمريكية جنوبية، تروي سكاوت فنش كيف دافع والدها المحامي عن رجل أسود اتُّهم ظلمًا.",
+   "cover": "20.jpg",
+   "fit": "slice",
+   "bg": "#5d3523",
+   "position": 20
+  },
+  {
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "year": "1925",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "نيك كاراواي يروي قصة جاي غاتسبي، الثري الغامض الذي يطارد حلمًا قديمًا في أمريكا العشرينات.",
+   "cover": "21.jpg",
+   "fit": "slice",
+   "bg": "#235872",
+   "position": 21
+  },
+  {
+   "title": "Jane Eyre",
+   "author": "Charlotte Brontë",
+   "year": "1847",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "فتاة يتيمة تصبح مربية في قصر ثورنفيلد، وتواجه الحب وسرًّا مخبّأً في أعلى القصر.",
+   "cover": "22.jpg",
+   "fit": "slice",
+   "bg": "#65574a",
+   "position": 22
+  },
+  {
+   "title": "Frankenstein",
+   "author": "Mary Shelley",
+   "year": "1818",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "عالم شاب يخلق كائنًا حيًّا ثم يهرب من مسؤوليته، فيبدأ صراع مأساوي بينهما.",
+   "cover": "23.jpg",
+   "fit": "slice",
+   "bg": "#767673",
+   "position": 23
+  },
+  {
+   "title": "Moby-Dick",
+   "author": "Herman Melville",
+   "year": "1851",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "الكابتن أخآب يطارد الحوت الأبيض في رحلة هوس يرويها البحّار إسماعيل.",
+   "cover": "24.jpg",
+   "fit": "meet",
+   "bg": "#999687",
+   "position": 24
+  },
+  {
+   "title": "The Old Man and the Sea",
+   "author": "Ernest Hemingway",
+   "year": "1952",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "صياد كوبي عجوز يصارع سمكة مارلن عملاقة وحيدًا في عرض البحر.",
+   "cover": "25.jpg",
+   "fit": "slice",
+   "bg": "#99a0ab",
+   "position": 25
+  },
+  {
+   "title": "Brave New World",
+   "author": "Aldous Huxley",
+   "year": "1932",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "عالم مستقبلي مستقر ومبرمج على المتعة، يجد فيه رجل من خارجه نفسه غريبًا.",
+   "cover": "26.jpg",
+   "fit": "slice",
+   "bg": "#4a6277",
+   "position": 26
+  },
+  {
+   "title": "The Catcher in the Rye",
+   "author": "J. D. Salinger",
+   "year": "1951",
+   "genre": "رواية",
+   "lang": "en",
+   "synopsis": "هولدن كولفيلد، مراهق طُرد من مدرسته، يتجوّل في نيويورك ثلاثة أيام.",
+   "cover": "27.jpg",
+   "fit": "slice",
+   "bg": "#d27e52",
+   "position": 27
+  },
+  {
+   "title": "Notre-Dame de Paris",
+   "author": "Victor Hugo",
+   "year": "1831",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "حكاية كازيمودو وإزميرالدا وكاتدرائية باريس في القرن الخامس عشر.",
+   "cover": "28.jpg",
+   "fit": "meet",
+   "bg": "#d7cab3",
+   "position": 28
+  },
+  {
+   "title": "Le Comte de Monte-Cristo",
+   "author": "Alexandre Dumas",
+   "year": "1844",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "إدمون دانتس يُسجن ظلمًا، ثم يعود متنكرًا ليقتصّ من الذين غدروا به.",
+   "cover": "29.jpg",
+   "fit": "slice",
+   "bg": "#ae9a84",
+   "position": 29
+  },
+  {
+   "title": "Madame Bovary",
+   "author": "Gustave Flaubert",
+   "year": "1857",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "إيمّا بوفاري تبحث عن حياة رومانسية تعوّض ملل زواجها الريفي، فتنتهي إلى الخراب.",
+   "cover": "30.jpg",
+   "fit": "slice",
+   "bg": "#635041",
+   "position": 30
+  },
+  {
+   "title": "La Peste",
+   "author": "Albert Camus",
+   "year": "1947",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "يضرب الطاعون مدينة وهران، ويقاوم طبيب وأصدقاؤه الوباء واللامعنى.",
+   "cover": "31.jpg",
+   "fit": "slice",
+   "bg": "#f9f4d7",
+   "position": 31
+  },
+  {
+   "title": "Candide",
+   "author": "Voltaire",
+   "year": "1759",
+   "genre": "حكاية فلسفية",
+   "lang": "fr",
+   "synopsis": "شاب ساذج متفائل يمرّ بالكوارث والحروب، ويتعلّم أخيرًا أن يعمل في حديقته.",
+   "cover": "32.jpg",
+   "fit": "slice",
+   "bg": "#6d5850",
+   "position": 32
+  },
+  {
+   "title": "Le Rouge et le Noir",
+   "author": "Stendhal",
+   "year": "1830",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "جوليان سوريل، ابن النجّار الطموح، يتسلّق السلّم الاجتماعي بين الكنيسة والأرستقراطية.",
+   "cover": "33.jpg",
+   "fit": "slice",
+   "bg": "#d3cbbf",
+   "position": 33
+  },
+  {
+   "title": "Germinal",
+   "author": "Émile Zola",
+   "year": "1885",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "إضراب عمال مناجم الفحم في شمال فرنسا، ومعاناة عائلات تقاوم الجوع.",
+   "cover": "34.jpg",
+   "fit": "meet",
+   "bg": "#92817c",
+   "position": 34
+  },
+  {
+   "title": "L'Amant",
+   "author": "Marguerite Duras",
+   "year": "1984",
+   "genre": "رواية",
+   "lang": "fr",
+   "synopsis": "فتاة فرنسية في فيتنام الاستعمارية تعيش علاقة سرّية مع رجل صيني ثري.",
+   "cover": "35.jpg",
+   "fit": "slice",
+   "bg": "#827d63",
+   "position": 35
+  }
+ ],
+ "collections": [
+  {
+   "nameAr": "روايات عن الغربة والهوية",
+   "nameEn": "Exile and identity",
+   "nameFr": "Exil et identité",
+   "titles": [
+    "موسم الهجرة إلى الشمال",
+    "ساق البامبو",
+    "رجال في الشمس",
+    "L'Étranger",
+    "The Catcher in the Rye"
+   ]
+  },
+  {
+   "nameAr": "كلاسيكيات فرنسية",
+   "nameEn": "French classics",
+   "nameFr": "Classiques français",
+   "titles": [
+    "Les Misérables",
+    "Le Comte de Monte-Cristo",
+    "Madame Bovary",
+    "Le Rouge et le Noir",
+    "Germinal"
+   ]
+  },
+  {
+   "nameAr": "عوالم متخيَّلة ومقلقة",
+   "nameEn": "Imagined and unsettling worlds",
+   "nameFr": "Mondes imaginés",
+   "titles": [
+    "1984",
+    "Brave New World",
+    "Frankenstein",
+    "One Hundred Years of Solitude",
+    "Le Petit Prince"
+   ]
+  }
+ ],
+ "monthTitle": "موسم الهجرة إلى الشمال",
+ "events": [
+  {
+   "title": "نادي القراءة",
+   "description": "نناقش كتاب الشهر مع فنجان قهوة. الموعد يُعلن هنا قريبًا."
+  },
+  {
+   "title": "لقاء مع كاتب",
+   "description": "ضيف من عالم الأدب يحدّثنا عن كتابه. الموعد يُعلن قريبًا."
+  },
+  {
+   "title": "جلسة قراءة بثلاث لغات",
+   "description": "نقرأ مقاطع قصيرة بالعربية والإنجليزية والفرنسية ونتحدث عنها. الموعد يُعلن قريبًا."
+  }
+ ],
+ "posts": [
+  {
+   "title": "كيف نختار كتاب الشهر؟",
+   "excerpt": "نختار كتابًا يستحق أن يُقرأ ويُناقش، ونتناوب بين اللغات الثلاث.",
+   "body": "نبدأ بعنوان معروف ثم نفتح الباب لاقتراحات القرّاء، ونحب أن يكون الكتاب قابلًا للنقاش على فنجان قهوة."
+  },
+  {
+   "title": "ثلاث روايات عربية لتبدئي بها",
+   "excerpt": "موسم الهجرة إلى الشمال، رجال في الشمس، وثلاثية غرناطة.",
+   "body": "ثلاث بوابات مختلفة إلى الرواية العربية: رحلة بين الشرق والغرب للطيب صالح، وحكاية الفلسطينيين الثلاثة لغسان كنفاني، وملحمة الأندلس لرضوى عاشور."
+  },
+  {
+   "title": "لماذا نقرأ بثلاث لغات؟",
+   "excerpt": "لأن كل لغة تفتح نافذة مختلفة على الفكرة نفسها.",
+   "body": "حين نقرأ كامو بالفرنسية وجبران بالعربية وأورويل بالإنجليزية، نلاحظ كيف يغيّر الصوت المعنى، وكيف تجتمع الأسئلة الإنسانية نفسها في ثلاثة أصوات."
+  }
+ ],
+ "settings": {
+  "address": "لبنان، زحلة",
+  "hours": "الإثنين – الخميس، 8:00 ص – 2:00 م",
+  "phone": "03458890"
+ }
+}
